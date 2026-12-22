@@ -1,6 +1,8 @@
 # Absolute Derry — Personal Archive
 
-[Visit the archive](https://absolutederry.github.io/)
+**🌐 Live website: [absolutederry.github.io](https://absolutederry.github.io/)**
+
+Visit the personal archive at the address above.
 
 A personal corner of the internet by **Derry**: a collection of thoughts, photographs, music, games, films, and the fictional worlds that leave a lasting impression.
 
